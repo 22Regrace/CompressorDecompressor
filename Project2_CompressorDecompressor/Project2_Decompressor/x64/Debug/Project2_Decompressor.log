@@ -1,0 +1,6 @@
+﻿  Decompressor.c
+D:\Tech\users\rgrace\Visual Studio\Project2_CompressorDecompressor\Project2_Decompressor\Decompressor.c(75,53): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\Tech\users\rgrace\Visual Studio\Project2_CompressorDecompressor\Project2_Decompressor\Decompressor.c(77,53): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\Tech\users\rgrace\Visual Studio\Project2_CompressorDecompressor\Project2_Decompressor\Decompressor.c(81,53): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\Tech\users\rgrace\Visual Studio\Project2_CompressorDecompressor\Project2_Decompressor\Decompressor.c(90,47): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  Project2_Decompressor.vcxproj -> D:\Tech\users\rgrace\Visual Studio\Project2_CompressorDecompressor\x64\Debug\Project2_Decompressor.exe

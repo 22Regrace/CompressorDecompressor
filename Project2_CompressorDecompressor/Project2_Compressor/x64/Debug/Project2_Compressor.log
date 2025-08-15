@@ -1,0 +1,3 @@
+﻿  Compresssor.c
+D:\Tech\users\rgrace\Visual Studio\Project2_CompressorDecompressor\Project2_Compressor\Compresssor.c(20,6): warning C4047: 'initializing': 'int' differs in levels of indirection from 'char [2]'
+  Project2_Compressor.vcxproj -> D:\Tech\users\rgrace\Visual Studio\Project2_CompressorDecompressor\x64\Debug\Project2_Compressor.exe
